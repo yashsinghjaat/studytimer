@@ -273,7 +273,7 @@ async function fetchWeather() {
       const { lat, lon, locationName } = await getAccurateLocation(); // from previous answer
   
       const response = await fetch(
-        `https://api.weatherapi.com/v1/forecast.json?key=f7cd48c33ff14fe6b21211010251801&q=${lat},${lon}&days=1&aqi=yes`
+        `https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/110084?unitGroup=metric&include=days%2Chours%2Ccurrent%2Calerts%2Cminutes%2Cevents&key=5DFF89B5LRVCNUDSA295GLPDY&contentType=json`
       );
       if (!response.ok) throw new Error("Weather API error");
   
