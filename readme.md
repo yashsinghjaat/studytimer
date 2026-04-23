@@ -236,6 +236,6 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 Made with ❤️ for students, by students.
 
-**[⭐ Star this repo](https://github.com/yourusername/studystream)** if StudyStream helped you focus!
+**[⭐ Star this repo](https://github.com/yashsinghjaat/studytimer)** if StudyStream helped you focus!
 
 </div>
